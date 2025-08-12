@@ -1,0 +1,219 @@
+.divis {
+    display: flex;
+    border-style: solid;
+    width: 700px;
+    height: 600px;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 100px;
+
+}
+.head {
+    display: flex;
+    border-style: hidden;
+    border-radius: 100px 100px 0px 0px;
+    width: 200px;
+    height: 100px;
+    background-color: pink;
+    justify-content: space-around;
+    align-items: end;
+    
+}
+
+.divis:hover .body {
+    animation: rot 2s infinite;
+}
+.divis:hover .leg1 {
+    animation: le1 2s infinite;
+}
+.divis:hover .leg2 {
+    animation : le2 2s infinite;
+}
+.divis:hover .handl {
+    animation: hal 2s infinite;
+}
+.divis:hover .handr {
+    animation: har 2s infinite;
+}
+
+.divis:hover .head {
+    animation: hea 2s infinite;
+}
+@keyframes hea {
+    0% {
+        width: 200px;
+    }
+    50% {
+        width:250px;
+        
+    }
+    100% {
+        width:200px;
+    }
+}
+.hole {
+    display: flex;
+    justify-content: center;
+    
+}
+.eyes {
+    display: flex;
+    padding-bottom: 20px;
+    width: 200px;
+    justify-content: space-around;
+    
+}
+.eye1 {
+    display: flex;
+    border-style: hidden;
+    border-radius: 100px;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+}
+.eye2 {
+    border-style: hidden;
+    border-radius: 100px;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+}
+
+.body {
+    background-color: pink;
+    width: 200px;
+    height: 200px;
+    border-radius: 0px 0px 20px 20px;
+    transition: transform  2s ease-in; 
+}
+
+.body-div {
+          
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-around;
+    width: 300px;
+}
+
+.body:hover {
+    animation: rot 2s infinite; 
+    cursor: pointer;
+    border-radius: 30%;
+}
+
+@keyframes rot {
+    0% {
+        transform: rotate(0deg);
+    }
+    50% {
+         transform: rotate(360deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+.leg {
+display: flex;
+justify-content: space-around;
+width: 200px;
+
+
+}
+.leg1 {
+    width: 30px;
+    height: 70px;
+    border-radius: 0px 0px 80px 80px;
+    background-color: pink;
+}
+.leg2 {
+    width: 30px;
+    height: 70px;
+    border-radius: 0px 0px 80px 80px;
+    background-color: pink;
+}
+
+.handl {
+    width: 30px;
+    height: 100px;
+    border-radius: 100px;
+    background-color: pink;
+    transition: transform 2s;
+    
+}
+.handl:hover {
+   animation: hal 2s infinite;
+}
+@keyframes hal {
+    0% {
+        transform: rotate(0deg);
+        transform-origin: top center;
+    }
+    50% {
+        transform: rotate(60deg);
+        transform-origin: top center;
+    }
+    100% {
+        transform: rotate(0deg);
+        transform-origin: top center;
+    }
+    
+}
+.handr:hover {
+    animation: har 2s infinite;
+}
+@keyframes har {
+    0% {
+        transform: rotate(0deg);
+        transform-origin: top center;
+    }
+    50% {
+        transform: rotate(-60deg);
+        transform-origin: top center;
+    }
+    100% {
+        transform: rotate(0deg);
+        transform-origin: top center;
+    }
+}
+.handr {   
+    width: 30px;
+    height: 100px;
+    border-radius: 100px;  
+    background-color: pink;
+    transition: transform 2s;
+}
+.leg1:hover {
+    animation: le1 2s infinite;
+}
+@keyframes le1 {
+    0% {
+        transform: rotate(0deg);
+        transform-origin: top center;
+    }
+    50% {
+        transform: rotate(25deg);
+        transform-origin: top center;
+    }
+    100% {
+        transform: rotate(0deg);
+        transform-origin: top center;
+    }
+}
+
+.leg2:hover {
+    animation: le2 2s infinite;
+}
+@keyframes le2 {
+    0% {
+        transform: rotate(0deg);
+         transform-origin: top center;
+    }
+    50% {
+        transform: rotate(-25deg);
+         transform-origin: top center;
+    }
+    100% {
+        transform: rotate(0deg);
+         transform-origin: top center;
+    }
+}
